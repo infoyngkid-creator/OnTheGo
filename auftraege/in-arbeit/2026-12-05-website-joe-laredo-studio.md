@@ -19,6 +19,8 @@ Astro + Tailwind, Hosting Cloudflare Pages. Repo: https://github.com/infoyngkid-
 - 2026-12-05 Redesign nach Feedback („zu KI-mäßig“): Tape-Deck-Player (3D, Kassetten-Regal, Spulen, echte VU-Pegel, Roh/Fertig-Monitor),
   neue Typo (Archivo extra-breit, Permanent Marker, Plex Mono), Kreppband-Labels, Preisliste auf Papier, Laufband. Lighthouse mobil 100/100/100/100.
   Hinweis: Hörproben als 30–60-s-Ausschnitte liefern (Deck lädt Datei komplett). iPhone-Test steht noch aus.
+- 2026-12-05 HQ-Pass: 3D-Kassette im Hero (Scheinwerfer, Staub, Maus/Scroll), Gold-Foil, Scroll-Reveals, Deck mit Holzmaserung/Schrauben/Glow.
+  Hero-Video jetzt optional (site.heroVideo). Lighthouse mobil weiter 100/100/100/100.
 - NÄCHSTER SCHRITT: Lars liefert Links/Daten (siehe unten), dann Phase D (Branch → main, Cloudflare Pages) nur mit OK.
 
 ## Offen bei Lars
