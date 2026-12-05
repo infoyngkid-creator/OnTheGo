@@ -16,6 +16,9 @@ Astro + Tailwind, Hosting Cloudflare Pages. Repo: https://github.com/infoyngkid-
   Build fehlerfrei, `astro check` 0 Fehler, Lighthouse mobil: Performance 100, Accessibility 100, SEO 100.
   A/B-Player getestet (Wechsel Roh/Fertig behält Position, nur eine Hörprobe spielt gleichzeitig).
 - Basement Grotesque nicht ladbar (Download blockiert) → Inter lokal als Fallback.
+- 2026-12-05 Redesign nach Feedback („zu KI-mäßig“): Tape-Deck-Player (3D, Kassetten-Regal, Spulen, echte VU-Pegel, Roh/Fertig-Monitor),
+  neue Typo (Archivo extra-breit, Permanent Marker, Plex Mono), Kreppband-Labels, Preisliste auf Papier, Laufband. Lighthouse mobil 100/100/100/100.
+  Hinweis: Hörproben als 30–60-s-Ausschnitte liefern (Deck lädt Datei komplett). iPhone-Test steht noch aus.
 - NÄCHSTER SCHRITT: Lars liefert Links/Daten (siehe unten), dann Phase D (Branch → main, Cloudflare Pages) nur mit OK.
 
 ## Offen bei Lars
