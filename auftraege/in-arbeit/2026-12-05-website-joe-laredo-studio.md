@@ -21,6 +21,8 @@ Astro + Tailwind, Hosting Cloudflare Pages. Repo: https://github.com/infoyngkid-
   Hinweis: Hörproben als 30–60-s-Ausschnitte liefern (Deck lädt Datei komplett). iPhone-Test steht noch aus.
 - 2026-12-05 HQ-Pass: 3D-Kassette im Hero (Scheinwerfer, Staub, Maus/Scroll), Gold-Foil, Scroll-Reveals, Deck mit Holzmaserung/Schrauben/Glow.
   Hero-Video jetzt optional (site.heroVideo). Lighthouse mobil weiter 100/100/100/100.
+- 2026-12-05 Auf Wunsch von Lars auf `main` (joelaredowebsite) gepusht. noindex/robots-Sperre aktiv bis `launchReady: true`.
+  Live-Schaltung: Lars verbindet Repo in Cloudflare Pages (Anleitung im README).
 - NÄCHSTER SCHRITT: Lars liefert Links/Daten (siehe unten), dann Phase D (Branch → main, Cloudflare Pages) nur mit OK.
 
 ## Offen bei Lars
