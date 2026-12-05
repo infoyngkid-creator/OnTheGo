@@ -23,6 +23,9 @@ Astro + Tailwind, Hosting Cloudflare Pages. Repo: https://github.com/infoyngkid-
   Hero-Video jetzt optional (site.heroVideo). Lighthouse mobil weiter 100/100/100/100.
 - 2026-12-05 Auf Wunsch von Lars auf `main` (joelaredowebsite) gepusht. noindex/robots-Sperre aktiv bis `launchReady: true`.
   Live-Schaltung: Lars verbindet Repo in Cloudflare Pages (Anleitung im README).
+- 2026-12-05 LIVE als Cloudflare Worker: https://joe-laredo-studio.info-yngkid.workers.dev (erster Build ok).
+  wrangler.jsonc + Canonical-Fix auf main (b004a7d), Build hängt wegen Cloudflare-Störung „Workers Builds degraded“.
+  Lars wollte keinen API-Token für Direkt-Deploy → bei Bedarf Build in Cloudflare abbrechen + Retry.
 - NÄCHSTER SCHRITT: Lars liefert Links/Daten (siehe unten), dann Phase D (Branch → main, Cloudflare Pages) nur mit OK.
 
 ## Offen bei Lars
