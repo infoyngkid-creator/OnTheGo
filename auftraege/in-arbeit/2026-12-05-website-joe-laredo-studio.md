@@ -1,0 +1,30 @@
+---
+titel: Website Joe Laredo Studio (Mixing, Mastering, A&R – Verkaufsseite)
+erstellt: 2026-12-05
+von: cloud
+status: in-arbeit
+ort: egal   # egal | lokal | cloud
+---
+
+## Auftrag
+Statische Verkaufs-Website nach CLAUDE_CODE_SPEC: Pakete ansehen, per Stripe Payment Links zahlen, Termine über Cal.com buchen.
+Astro + Tailwind, Hosting Cloudflare Pages. Repo: https://github.com/infoyngkid-creator/joelaredowebsite
+(nicht das EPK-Repo joe-laredo-movies).
+
+## Fortschritt
+- 2026-12-05 Phasen A–C fertig, gepusht auf Branch `claude/joe-laredo-studio-bx44eh` (noch nicht main).
+  Build fehlerfrei, `astro check` 0 Fehler, Lighthouse mobil: Performance 100, Accessibility 100, SEO 100.
+  A/B-Player getestet (Wechsel Roh/Fertig behält Position, nur eine Hörprobe spielt gleichzeitig).
+- Basement Grotesque nicht ladbar (Download blockiert) → Inter lokal als Fallback.
+- NÄCHSTER SCHRITT: Lars liefert Links/Daten (siehe unten), dann Phase D (Branch → main, Cloudflare Pages) nur mit OK.
+
+## Offen bei Lars
+- [ ] 4 Stripe Payment Links (Mastering, Mixing, Mix+Master, EP) → `src/data/services.ts`
+- [ ] Cal.com-Konto + Events session-60, song-check, release-plan, erstcall → dann `calActive: true` in `src/data/site.ts`
+- [ ] Impressum-Daten (Name, Anschrift, E-Mail) → `src/data/site.ts`
+- [ ] Datenschutz, AGB, Widerruf aus Generator/Anwalt
+- [ ] 3 echte Vorher/Nachher-Hörproben (mit Erlaubnis), Foto, Hero-Video
+- [ ] Texte A&R + Über mich final, FAQ prüfen
+- [ ] Domain, Studio-Mail (aktuell joe.laredo@outlook.com), Basement-Grotesque-Datei
+
+## Ergebnis
